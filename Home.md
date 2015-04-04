@@ -1,5 +1,4 @@
-### Home
-**About CodeDesigner**
+### About CodeDesigner
 
 CodeDesigner written by **michalbliznak** : http://sourceforge.net/projects/codedesigner/
 
